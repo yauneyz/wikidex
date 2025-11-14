@@ -1,0 +1,29 @@
+We are building a wikipedia-powered RAG "AI search". It has several layers.
+
+* Embedding model - Python
+- uses a model to compute chunk embeddings
+
+* Indexer
+- uses an off the shelf vector db
+- exposes upsert api
+
+* Ingester (Go)
+- Uses off the shelf vector db
+- Wikipedia -> Chunks -> Embeddings -> Database
+- Distributed
+
+* LLM Server (GO + VLLM)
+- handles the query
+
+* RAG (go)
+- recieves query
+- embeds query
+- searches vectordb
+- calls the llm to get the answer
+- returns the answer + contexts
+
+* Gateway- GO
+- off the shelf
+
+* Docker
+- puts it all together and exposes an html port

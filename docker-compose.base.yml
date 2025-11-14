@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+  vectordb:
+    image: qdrant/qdrant:latest
+    container_name: vectordb
+    ports:
+      - "6333:6333" # HTTP
+      - "6334:6334" # gRPC
+    volumes:
+      - ./data/qdrant:/qdrant/storage
+
+  vllm:
+    image: vllm/vllm-openai:latest
+    container_name: vllm
+    command: >
+      --model meta-llama/Meta-Llama-3-8B-Instruct
+      --port 8000
+    ports:
+      - "8000:8000"

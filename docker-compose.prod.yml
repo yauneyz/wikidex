@@ -1,0 +1,73 @@
+version: "3.9"
+
+services:
+  embedder:
+    build:
+      context: .
+      dockerfile: ./embedder/Dockerfile
+      target: prod
+    container_name: embedder
+    env_file:
+      - .env
+
+  indexer:
+    build:
+      context: .
+      dockerfile: ./indexer/Dockerfile
+      target: prod
+    container_name: indexer
+    env_file:
+      - .env
+    depends_on:
+      - vectordb
+      - embedder
+
+  ingester:
+    build:
+      context: .
+      dockerfile: ./ingester/Dockerfile
+      target: prod
+    container_name: ingester
+    env_file:
+      - .env
+    depends_on:
+      - vectordb
+      - embedder
+      - indexer
+
+  llm:
+    build:
+      context: .
+      dockerfile: ./llm/Dockerfile
+      target: prod
+    container_name: llm
+    env_file:
+      - .env
+    depends_on:
+      - vllm
+
+  rag:
+    build:
+      context: .
+      dockerfile: ./rag/Dockerfile
+      target: prod
+    container_name: rag
+    env_file:
+      - .env
+    depends_on:
+      - vectordb
+      - embedder
+      - llm
+
+  gateway:
+    build:
+      context: .
+      dockerfile: ./gateway/Dockerfile
+      target: prod
+    container_name: gateway
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    depends_on:
+      - rag

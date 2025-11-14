@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  # In dev we just reuse the infra definitions from base.
+  # You run Go services and embedder on the host.
+
+  # Optional: if you prefer embedder in Docker dev with --reload,
+  # uncomment this and use it instead of running embedder on host.
+  #
+  # embedder:
+  #   build:
+  #     context: .
+  #     dockerfile: ./embedder/Dockerfile
+  #     target: dev
+  #   container_name: embedder
+  #   ports:
+  #     - "8100:8100"
+  #   volumes:
+  #     - ./embedder:/app
