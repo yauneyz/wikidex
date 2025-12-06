@@ -9,10 +9,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
  && rm -rf /var/lib/apt/lists/*
 
-COPY embedder/requirements.txt ./requirements.txt
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir uv==0.9.7
 
-COPY embedder/ .
+COPY embedder/pyproject.toml embedder/uv.lock ./
+RUN UV_CACHE_DIR=/tmp/uv-cache uv pip sync uv.lock --system --no-cache \
+ && rm -rf /tmp/uv-cache
+
+COPY embedder/src ./src
+RUN uv pip install --system --no-deps --editable .
 
 EXPOSE 8100
 

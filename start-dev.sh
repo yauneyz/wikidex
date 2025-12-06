@@ -48,6 +48,7 @@ check_tool() {
 
 check_tool air
 check_tool python3
+check_tool uv
 
 # ---------- Helpers ----------
 start_go_service() {
@@ -70,7 +71,7 @@ start_embedder() {
 
   (
     cd "${ROOT_DIR}/embedder"
-    python3 -m uvicorn main:app \
+    uv run uvicorn embedder.main:app \
       --host "${EMBEDDER_HOST}" \
       --port "${EMBEDDER_PORT}" \
       --reload

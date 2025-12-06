@@ -1,0 +1,12 @@
+What does the embedder even do?
+
+Recieves grpc request
+
+
+
+Plan:-
+- call the embedding model on a chunk - unit test
+- we mock the repc call in a test, giving it a valid call, make sure we deserialize it properly
+- get grpc request working - unit test that this works somehow
+- grpc return
+- combine chunk and embedding mode

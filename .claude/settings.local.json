@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod init:*)",
+      "Bash(go mod tidy:*)",
+      "Bash(/data/zac/zac/development/go/wikidex/scripts/proto-compile.sh:*)",
+      "Bash(python -m grpc_tools.protoc:*)",
+      "Bash(rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

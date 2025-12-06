@@ -1,4 +1,4 @@
-# embedder/main.py
+# embedder/src/embedder/main.py
 import os
 from fastapi import FastAPI
 from fastapi.responses import PlainTextResponse

@@ -1,0 +1,14 @@
+
+- Embedder
+  - get the proto files compiled, get the stubs
+  - unit tests for:
+    - responding to a dummy grpc call
+    - embedding a string
+    - grpc test to properly parse the call
+    - grpc returns a fully embedded thing
+
+- Indexer
+- Ingester
+- LLM Server
+- RAG
+- Gateway
