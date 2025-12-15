@@ -24,7 +24,7 @@ _sym_db = _symbol_database.Default()
 
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x1b\x65mbeddings/embeddings.proto\x12\nembeddings\"!\n\x10\x45mbeddingRequest\x12\r\n\x05query\x18\x01 \x01(\t\"#\n\x0e\x45mbeddingReply\x12\x11\n\tembedding\x18\x01 \x01(\t2U\n\x07\x45mbeder\x12J\n\x0cGetEmbedding\x12\x1c.embeddings.EmbeddingRequest\x1a\x1a.embeddings.EmbeddingReply\"\x00\x42\x14Z\x12wikidex/embeddingsb\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x1b\x65mbeddings/embeddings.proto\x12\nembeddings\"!\n\x10\x45mbeddingRequest\x12\r\n\x05query\x18\x01 \x01(\t\"#\n\x0e\x45mbeddingReply\x12\x11\n\tembedding\x18\x01 \x03(\x02\x32U\n\x07\x45mbeder\x12J\n\x0cGetEmbedding\x12\x1c.embeddings.EmbeddingRequest\x1a\x1a.embeddings.EmbeddingReply\"\x00\x42\x14Z\x12wikidex/embeddingsb\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)

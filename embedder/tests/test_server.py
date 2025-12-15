@@ -3,6 +3,7 @@ import grpc
 from grpc_testing import server_from_dictionary, strict_real_time
 
 from embedder.server import EmbederService
+from embedder.model import EmbeddingModel
 from embedder.pb.embeddings import embeddings_pb2, embeddings_pb2_grpc
 
 

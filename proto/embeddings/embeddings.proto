@@ -14,5 +14,5 @@ message EmbeddingRequest {
 }
 
 message EmbeddingReply {
-  string embedding = 1;
+  repeated float embedding = 1;
 }

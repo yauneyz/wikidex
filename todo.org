@@ -8,6 +8,10 @@
     - grpc returns a fully embedded thing
 
 - Indexer
+  - get qdrant up
+  - write to qdrant
+  - read from qdrant
+  - make a call to embedder
 - Ingester
 - LLM Server
 - RAG

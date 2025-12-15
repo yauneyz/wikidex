@@ -67,7 +67,7 @@ func (x *EmbeddingRequest) GetQuery() string {
 
 type EmbeddingReply struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Embedding     string                 `protobuf:"bytes,1,opt,name=embedding,proto3" json:"embedding,omitempty"`
+	Embedding     []float32              `protobuf:"fixed32,1,rep,packed,name=embedding,proto3" json:"embedding,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -102,11 +102,11 @@ func (*EmbeddingReply) Descriptor() ([]byte, []int) {
 	return file_embeddings_embeddings_proto_rawDescGZIP(), []int{1}
 }
 
-func (x *EmbeddingReply) GetEmbedding() string {
+func (x *EmbeddingReply) GetEmbedding() []float32 {
 	if x != nil {
 		return x.Embedding
 	}
-	return ""
+	return nil
 }
 
 var File_embeddings_embeddings_proto protoreflect.FileDescriptor
@@ -118,7 +118,7 @@ const file_embeddings_embeddings_proto_rawDesc = "" +
 	"\x10EmbeddingRequest\x12\x14\n" +
 	"\x05query\x18\x01 \x01(\tR\x05query\".\n" +
 	"\x0eEmbeddingReply\x12\x1c\n" +
-	"\tembedding\x18\x01 \x01(\tR\tembedding2U\n" +
+	"\tembedding\x18\x01 \x03(\x02R\tembedding2U\n" +
 	"\aEmbeder\x12J\n" +
 	"\fGetEmbedding\x12\x1c.embeddings.EmbeddingRequest\x1a\x1a.embeddings.EmbeddingReply\"\x00B\x14Z\x12wikidex/embeddingsb\x06proto3"
 

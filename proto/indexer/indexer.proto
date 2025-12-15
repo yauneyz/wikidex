@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package embeddings;
+
+option go_package = "wikidex/indexer";
+
+service Indexer {
+  rpc IndexChunk (IndexRequest) returns (IndexReply) {}
+}
+
+message IndexRequest {
+  string chunk = 1;
+}
+
+message IndexReply {
+  bool success = 1;
+}
