@@ -14,7 +14,12 @@
       "Bash(export LD_LIBRARY_PATH=\"/nix/store/fly29nz0gwiww48y76myy0mimv12wz5w-gcc-14.3.0-lib/lib\")",
       "WebSearch",
       "WebFetch(domain:github.com)",
-      "WebFetch(domain:wiki.nixos.org)"
+      "WebFetch(domain:wiki.nixos.org)",
+      "Bash(exec zsh -c 'cd /data/zac/zac/development/go/wikidex/embedder && echo \"\"NIX_LD_LIBRARY_PATH: $NIX_LD_LIBRARY_PATH\"\" && echo \"\"LD_LIBRARY_PATH: $LD_LIBRARY_PATH\"\"')",
+      "Bash(exec zsh -c 'cd /data/zac/zac/development/go/wikidex/embedder && uv run pytest')",
+      "Bash(exec zsh -c 'cd /data/zac/zac/development/go/wikidex/embedder && echo \"\"NIX_LD_LIBRARY_PATH: $NIX_LD_LIBRARY_PATH\"\" && echo \"\"LD_LIBRARY_PATH: $LD_LIBRARY_PATH\"\" && echo \"\"\"\" && uv run pytest')",
+      "Bash(. /nix/store/fm35p7jgl4k7xhpvrpq2yqrbkp6d7mqm-hm-session-vars.sh/etc/profile.d/hm-session-vars.sh)",
+      "Bash(unset:*)"
     ],
     "deny": [],
     "ask": []
