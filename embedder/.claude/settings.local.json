@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run pytest:*)",
+      "Bash(uv pip:*)",
+      "Bash(echo:*)",
+      "WebSearch",
+      "WebFetch(domain:wiki.nixos.org)",
+      "WebFetch(domain:discourse.nixos.org)",
+      "Bash(python3:*)",
+      "Bash(direnv version:*)",
+      "Bash(direnv allow:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

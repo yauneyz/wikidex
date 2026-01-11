@@ -1,0 +1,4 @@
+What this is going to do:
+
+main.go:
+- call the dump process that does the indexing

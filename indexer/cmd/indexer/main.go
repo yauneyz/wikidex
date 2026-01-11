@@ -4,6 +4,8 @@ import (
 	"log"
 	"net/http"
 	"os"
+
+	"github.com/yauneyz/wikidex/indexer/internal/parser"
 )
 
 const (
@@ -13,6 +15,10 @@ const (
 )
 
 func main() {
+	parser.OpenDump()
+}
+
+func test_rpc() {
 	addr := os.Getenv(envVar)
 	if addr == "" {
 		addr = defaultAddr
