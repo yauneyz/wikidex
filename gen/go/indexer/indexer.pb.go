@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.10
 // 	protoc        v6.33.0
-// source: indexer/indexer.proto
+// source: embedder/pb/indexer/indexer.proto
 
 package indexer
 
@@ -30,7 +30,7 @@ type IndexRequest struct {
 
 func (x *IndexRequest) Reset() {
 	*x = IndexRequest{}
-	mi := &file_indexer_indexer_proto_msgTypes[0]
+	mi := &file_embedder_pb_indexer_indexer_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -42,7 +42,7 @@ func (x *IndexRequest) String() string {
 func (*IndexRequest) ProtoMessage() {}
 
 func (x *IndexRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_indexer_indexer_proto_msgTypes[0]
+	mi := &file_embedder_pb_indexer_indexer_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -55,7 +55,7 @@ func (x *IndexRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use IndexRequest.ProtoReflect.Descriptor instead.
 func (*IndexRequest) Descriptor() ([]byte, []int) {
-	return file_indexer_indexer_proto_rawDescGZIP(), []int{0}
+	return file_embedder_pb_indexer_indexer_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *IndexRequest) GetChunk() string {
@@ -74,7 +74,7 @@ type IndexReply struct {
 
 func (x *IndexReply) Reset() {
 	*x = IndexReply{}
-	mi := &file_indexer_indexer_proto_msgTypes[1]
+	mi := &file_embedder_pb_indexer_indexer_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -86,7 +86,7 @@ func (x *IndexReply) String() string {
 func (*IndexReply) ProtoMessage() {}
 
 func (x *IndexReply) ProtoReflect() protoreflect.Message {
-	mi := &file_indexer_indexer_proto_msgTypes[1]
+	mi := &file_embedder_pb_indexer_indexer_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -99,7 +99,7 @@ func (x *IndexReply) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use IndexReply.ProtoReflect.Descriptor instead.
 func (*IndexReply) Descriptor() ([]byte, []int) {
-	return file_indexer_indexer_proto_rawDescGZIP(), []int{1}
+	return file_embedder_pb_indexer_indexer_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *IndexReply) GetSuccess() bool {
@@ -109,11 +109,11 @@ func (x *IndexReply) GetSuccess() bool {
 	return false
 }
 
-var File_indexer_indexer_proto protoreflect.FileDescriptor
+var File_embedder_pb_indexer_indexer_proto protoreflect.FileDescriptor
 
-const file_indexer_indexer_proto_rawDesc = "" +
+const file_embedder_pb_indexer_indexer_proto_rawDesc = "" +
 	"\n" +
-	"\x15indexer/indexer.proto\x12\n" +
+	"!embedder/pb/indexer/indexer.proto\x12\n" +
 	"embeddings\"$\n" +
 	"\fIndexRequest\x12\x14\n" +
 	"\x05chunk\x18\x01 \x01(\tR\x05chunk\"&\n" +
@@ -125,23 +125,23 @@ const file_indexer_indexer_proto_rawDesc = "" +
 	"IndexChunk\x12\x18.embeddings.IndexRequest\x1a\x16.embeddings.IndexReply\"\x00B\x11Z\x0fwikidex/indexerb\x06proto3"
 
 var (
-	file_indexer_indexer_proto_rawDescOnce sync.Once
-	file_indexer_indexer_proto_rawDescData []byte
+	file_embedder_pb_indexer_indexer_proto_rawDescOnce sync.Once
+	file_embedder_pb_indexer_indexer_proto_rawDescData []byte
 )
 
-func file_indexer_indexer_proto_rawDescGZIP() []byte {
-	file_indexer_indexer_proto_rawDescOnce.Do(func() {
-		file_indexer_indexer_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_indexer_indexer_proto_rawDesc), len(file_indexer_indexer_proto_rawDesc)))
+func file_embedder_pb_indexer_indexer_proto_rawDescGZIP() []byte {
+	file_embedder_pb_indexer_indexer_proto_rawDescOnce.Do(func() {
+		file_embedder_pb_indexer_indexer_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_embedder_pb_indexer_indexer_proto_rawDesc), len(file_embedder_pb_indexer_indexer_proto_rawDesc)))
 	})
-	return file_indexer_indexer_proto_rawDescData
+	return file_embedder_pb_indexer_indexer_proto_rawDescData
 }
 
-var file_indexer_indexer_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
-var file_indexer_indexer_proto_goTypes = []any{
+var file_embedder_pb_indexer_indexer_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
+var file_embedder_pb_indexer_indexer_proto_goTypes = []any{
 	(*IndexRequest)(nil), // 0: embeddings.IndexRequest
 	(*IndexReply)(nil),   // 1: embeddings.IndexReply
 }
-var file_indexer_indexer_proto_depIdxs = []int32{
+var file_embedder_pb_indexer_indexer_proto_depIdxs = []int32{
 	0, // 0: embeddings.Indexer.IndexChunk:input_type -> embeddings.IndexRequest
 	1, // 1: embeddings.Indexer.IndexChunk:output_type -> embeddings.IndexReply
 	1, // [1:2] is the sub-list for method output_type
@@ -151,26 +151,26 @@ var file_indexer_indexer_proto_depIdxs = []int32{
 	0, // [0:0] is the sub-list for field type_name
 }
 
-func init() { file_indexer_indexer_proto_init() }
-func file_indexer_indexer_proto_init() {
-	if File_indexer_indexer_proto != nil {
+func init() { file_embedder_pb_indexer_indexer_proto_init() }
+func file_embedder_pb_indexer_indexer_proto_init() {
+	if File_embedder_pb_indexer_indexer_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_indexer_indexer_proto_rawDesc), len(file_indexer_indexer_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_embedder_pb_indexer_indexer_proto_rawDesc), len(file_embedder_pb_indexer_indexer_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   2,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_indexer_indexer_proto_goTypes,
-		DependencyIndexes: file_indexer_indexer_proto_depIdxs,
-		MessageInfos:      file_indexer_indexer_proto_msgTypes,
+		GoTypes:           file_embedder_pb_indexer_indexer_proto_goTypes,
+		DependencyIndexes: file_embedder_pb_indexer_indexer_proto_depIdxs,
+		MessageInfos:      file_embedder_pb_indexer_indexer_proto_msgTypes,
 	}.Build()
-	File_indexer_indexer_proto = out.File
-	file_indexer_indexer_proto_goTypes = nil
-	file_indexer_indexer_proto_depIdxs = nil
+	File_embedder_pb_indexer_indexer_proto = out.File
+	file_embedder_pb_indexer_indexer_proto_goTypes = nil
+	file_embedder_pb_indexer_indexer_proto_depIdxs = nil
 }

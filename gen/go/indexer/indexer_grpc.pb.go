@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.5.1
 // - protoc             v6.33.0
-// source: indexer/indexer.proto
+// source: embedder/pb/indexer/indexer.proto
 
 package indexer
 
@@ -117,5 +117,5 @@ var Indexer_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "indexer/indexer.proto",
+	Metadata: "embedder/pb/indexer/indexer.proto",
 }

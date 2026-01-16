@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.5.1
 // - protoc             v6.33.0
-// source: embeddings/embeddings.proto
+// source: embedder/pb/embeddings/embeddings.proto
 
 package embeddings
 
@@ -117,5 +117,5 @@ var Embeder_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "embeddings/embeddings.proto",
+	Metadata: "embedder/pb/embeddings/embeddings.proto",
 }

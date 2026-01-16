@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.10
 // 	protoc        v6.33.0
-// source: embeddings/embeddings.proto
+// source: embedder/pb/embeddings/embeddings.proto
 
 package embeddings
 
@@ -30,7 +30,7 @@ type EmbeddingRequest struct {
 
 func (x *EmbeddingRequest) Reset() {
 	*x = EmbeddingRequest{}
-	mi := &file_embeddings_embeddings_proto_msgTypes[0]
+	mi := &file_embedder_pb_embeddings_embeddings_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -42,7 +42,7 @@ func (x *EmbeddingRequest) String() string {
 func (*EmbeddingRequest) ProtoMessage() {}
 
 func (x *EmbeddingRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_embeddings_embeddings_proto_msgTypes[0]
+	mi := &file_embedder_pb_embeddings_embeddings_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -55,7 +55,7 @@ func (x *EmbeddingRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use EmbeddingRequest.ProtoReflect.Descriptor instead.
 func (*EmbeddingRequest) Descriptor() ([]byte, []int) {
-	return file_embeddings_embeddings_proto_rawDescGZIP(), []int{0}
+	return file_embedder_pb_embeddings_embeddings_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *EmbeddingRequest) GetQuery() string {
@@ -74,7 +74,7 @@ type EmbeddingReply struct {
 
 func (x *EmbeddingReply) Reset() {
 	*x = EmbeddingReply{}
-	mi := &file_embeddings_embeddings_proto_msgTypes[1]
+	mi := &file_embedder_pb_embeddings_embeddings_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -86,7 +86,7 @@ func (x *EmbeddingReply) String() string {
 func (*EmbeddingReply) ProtoMessage() {}
 
 func (x *EmbeddingReply) ProtoReflect() protoreflect.Message {
-	mi := &file_embeddings_embeddings_proto_msgTypes[1]
+	mi := &file_embedder_pb_embeddings_embeddings_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -99,7 +99,7 @@ func (x *EmbeddingReply) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use EmbeddingReply.ProtoReflect.Descriptor instead.
 func (*EmbeddingReply) Descriptor() ([]byte, []int) {
-	return file_embeddings_embeddings_proto_rawDescGZIP(), []int{1}
+	return file_embedder_pb_embeddings_embeddings_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *EmbeddingReply) GetEmbedding() []float32 {
@@ -109,11 +109,11 @@ func (x *EmbeddingReply) GetEmbedding() []float32 {
 	return nil
 }
 
-var File_embeddings_embeddings_proto protoreflect.FileDescriptor
+var File_embedder_pb_embeddings_embeddings_proto protoreflect.FileDescriptor
 
-const file_embeddings_embeddings_proto_rawDesc = "" +
+const file_embedder_pb_embeddings_embeddings_proto_rawDesc = "" +
 	"\n" +
-	"\x1bembeddings/embeddings.proto\x12\n" +
+	"'embedder/pb/embeddings/embeddings.proto\x12\n" +
 	"embeddings\"(\n" +
 	"\x10EmbeddingRequest\x12\x14\n" +
 	"\x05query\x18\x01 \x01(\tR\x05query\".\n" +
@@ -123,23 +123,23 @@ const file_embeddings_embeddings_proto_rawDesc = "" +
 	"\fGetEmbedding\x12\x1c.embeddings.EmbeddingRequest\x1a\x1a.embeddings.EmbeddingReply\"\x00B\x14Z\x12wikidex/embeddingsb\x06proto3"
 
 var (
-	file_embeddings_embeddings_proto_rawDescOnce sync.Once
-	file_embeddings_embeddings_proto_rawDescData []byte
+	file_embedder_pb_embeddings_embeddings_proto_rawDescOnce sync.Once
+	file_embedder_pb_embeddings_embeddings_proto_rawDescData []byte
 )
 
-func file_embeddings_embeddings_proto_rawDescGZIP() []byte {
-	file_embeddings_embeddings_proto_rawDescOnce.Do(func() {
-		file_embeddings_embeddings_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_embeddings_embeddings_proto_rawDesc), len(file_embeddings_embeddings_proto_rawDesc)))
+func file_embedder_pb_embeddings_embeddings_proto_rawDescGZIP() []byte {
+	file_embedder_pb_embeddings_embeddings_proto_rawDescOnce.Do(func() {
+		file_embedder_pb_embeddings_embeddings_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_embedder_pb_embeddings_embeddings_proto_rawDesc), len(file_embedder_pb_embeddings_embeddings_proto_rawDesc)))
 	})
-	return file_embeddings_embeddings_proto_rawDescData
+	return file_embedder_pb_embeddings_embeddings_proto_rawDescData
 }
 
-var file_embeddings_embeddings_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
-var file_embeddings_embeddings_proto_goTypes = []any{
+var file_embedder_pb_embeddings_embeddings_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
+var file_embedder_pb_embeddings_embeddings_proto_goTypes = []any{
 	(*EmbeddingRequest)(nil), // 0: embeddings.EmbeddingRequest
 	(*EmbeddingReply)(nil),   // 1: embeddings.EmbeddingReply
 }
-var file_embeddings_embeddings_proto_depIdxs = []int32{
+var file_embedder_pb_embeddings_embeddings_proto_depIdxs = []int32{
 	0, // 0: embeddings.Embeder.GetEmbedding:input_type -> embeddings.EmbeddingRequest
 	1, // 1: embeddings.Embeder.GetEmbedding:output_type -> embeddings.EmbeddingReply
 	1, // [1:2] is the sub-list for method output_type
@@ -149,26 +149,26 @@ var file_embeddings_embeddings_proto_depIdxs = []int32{
 	0, // [0:0] is the sub-list for field type_name
 }
 
-func init() { file_embeddings_embeddings_proto_init() }
-func file_embeddings_embeddings_proto_init() {
-	if File_embeddings_embeddings_proto != nil {
+func init() { file_embedder_pb_embeddings_embeddings_proto_init() }
+func file_embedder_pb_embeddings_embeddings_proto_init() {
+	if File_embedder_pb_embeddings_embeddings_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_embeddings_embeddings_proto_rawDesc), len(file_embeddings_embeddings_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_embedder_pb_embeddings_embeddings_proto_rawDesc), len(file_embedder_pb_embeddings_embeddings_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   2,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_embeddings_embeddings_proto_goTypes,
-		DependencyIndexes: file_embeddings_embeddings_proto_depIdxs,
-		MessageInfos:      file_embeddings_embeddings_proto_msgTypes,
+		GoTypes:           file_embedder_pb_embeddings_embeddings_proto_goTypes,
+		DependencyIndexes: file_embedder_pb_embeddings_embeddings_proto_depIdxs,
+		MessageInfos:      file_embedder_pb_embeddings_embeddings_proto_msgTypes,
 	}.Build()
-	File_embeddings_embeddings_proto = out.File
-	file_embeddings_embeddings_proto_goTypes = nil
-	file_embeddings_embeddings_proto_depIdxs = nil
+	File_embedder_pb_embeddings_embeddings_proto = out.File
+	file_embedder_pb_embeddings_embeddings_proto_goTypes = nil
+	file_embedder_pb_embeddings_embeddings_proto_depIdxs = nil
 }

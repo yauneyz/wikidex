@@ -23,7 +23,7 @@ protoc \
 	$(find "$PROTO_ROOT" -name '*.proto')
 
 # --- Python: generate all services/types for embedder ---
-python -m grpc_tools.protoc \
+uv run python -m grpc_tools.protoc \
 	-I "$PROTO_ROOT" \
 	--python_out="$PY_OUT" \
 	--grpc_python_out="$PY_OUT" \
